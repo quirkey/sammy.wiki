@@ -1,0 +1,20 @@
+A list of people, companies, and organizations using Sammy and enjoying it.
+
+Add yourself by timezone, copying one of the examples below.
+
+### -5:00 EST
+
+#### People
+
+* Michael Bernstein / NYC / [[http://github.com/mrb]] / [[@mrb_bk|http://twitter.com/mrb_bk]]
+
+#### Companies
+
+* Paperless Post / NYC / [[http://www.paperlesspost.com]]
+* Wejetset / Philadelphia / [[http://www.wejetset.com]]
+
+### -8:00 PST
+
+#### People
+
+* Aaron Quint / Bay Area / [[http://github.com/quirkey]] / [[@aq|http://twitter.com/aq]]

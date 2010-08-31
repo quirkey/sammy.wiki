@@ -4,7 +4,7 @@ Welcome to the Sammy.js Wiki
 
 * [[Presentations]]
 * [[Articles and Blog Posts]]
-* [[Examples andOSS Projects]]
+* [[Examples and OSS Projects]]
 * [[People and Companies using Sammy]]
 * [[In The Wild]]
 

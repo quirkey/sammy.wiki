@@ -1,0 +1,5 @@
+Add your projects and examples here with links to source on github where possible.
+
+* [[boom_amazing|http://github.com/langalex/boom_amazing]] - a couchapp that lets you run (and later replay) a presentation by panning, rotating and zooming in an svg file
+* [[processing-js-studio|http://github.com/hpoydar/processing-js-studio]] Web-based application to store Processing JS sketches and renderings.
+* [[swinger|http://github.com/quirkey/swinger]] - Keynote like tool built with Couchapp and Sammy.js, live demo at [[http://swinger.quirkey.com]]
