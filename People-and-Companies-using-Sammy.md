@@ -24,6 +24,16 @@ Add yourself by timezone, copying one of the examples below.
 
 * TRiX / Poland / [[http://trix.pl]]
 
+### -3:00 GMT
+
+#### People
+
+* Rainer Borene / Brazil / [[http://github.com/rainerborene]] / [[@rainerborene|http://twitter.com/rainerborene]]
+
+#### Companies
+
+* Fluzz / Brazil / [[http://fluzz.com.br]]
+
 ### -5:00 EST
 
 #### People
