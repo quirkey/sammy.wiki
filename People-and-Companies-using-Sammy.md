@@ -10,6 +10,10 @@ Add yourself by timezone, copying one of the examples below.
 
 * Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
 
+#### Companies
+
+* [[Rotaville Rota Software|http://rotaville.com.com]] / [[@rotaville|http://twitter.com/rotaville]]
+
 ### -5:00 EST
 
 #### People
