@@ -3,9 +3,9 @@ Welcome to the Sammy.js Wiki
 ## Resources
 
 * [[Presentations]]
-* [[Articles/Blog Posts]]
-* [[Examples/OSS Projects]]
-* [[People/Companies using Sammy]]
+* [[Articles and Blog Posts]]
+* [[Examples andOSS Projects]]
+* [[People and Companies using Sammy]]
 * [[In The Wild]]
 
 
