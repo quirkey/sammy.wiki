@@ -15,7 +15,7 @@ Add yourself by timezone, copying one of the examples below.
 #### People
 
 * Michael Bernstein / NYC / [[http://github.com/mrb]] / [[@mrb_bk|http://twitter.com/mrb_bk]]
-* Brandon Keepers / Holland, MI / [[http://github.com/bkeepers]] / [[@bkeepers|http://twitter.com/bkeepers]]
+* Brandon Keepers / Holland, MI / [[http://github.com/brandon]] / [[@bkeepers|http://twitter.com/bkeepers]]
 
 #### Companies
 
