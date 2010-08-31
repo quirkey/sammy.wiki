@@ -15,11 +15,13 @@ Add yourself by timezone, copying one of the examples below.
 #### People
 
 * Michael Bernstein / NYC / [[http://github.com/mrb]] / [[@mrb_bk|http://twitter.com/mrb_bk]]
+* Brandon Keepers / Holland, MI / [[http://github.com/bkeepers]] / [[@bkeepers|http://twitter.com/bkeepers]]
 
 #### Companies
 
 * Paperless Post / NYC / [[http://www.paperlesspost.com]]
 * Wejetset / Philadelphia / [[http://www.wejetset.com]]
+* Collective Idea / Holland, MI / [[http://collectiveidea.com]]
 
 ### -8:00 PST
 
