@@ -42,3 +42,4 @@ Add yourself by timezone, copying one of the examples below.
 #### People
 
 * Aaron Quint / Bay Area / [[http://github.com/quirkey]] / [[@aq|http://twitter.com/aq]]
+* Pierre Larochelle / San Francisco / [[http://github.com/pierrel]] / [[@pierre_l | http://twitter.com/pierre_l]]
