@@ -13,7 +13,16 @@ Add yourself by timezone, copying one of the examples below.
 
 #### Companies
 
-* [[Rotaville Rota Software|http://rotaville.com]] / [[@rotaville|http://twitter.com/rotaville]]
+### +1:00 GMT
+
+#### People
+
+* Tomasz Mazur / Pszczyna / [[http://github.com/defkode]] / [[@defkode|http://twitter.com/defkode]]
+* Jacek Becela / Pszczyna / [[http://github.com/ncr]] / [[@jacek_becela|http://twitter.com/jacek_becela]]
+
+#### Companies
+
+* TRiX / Poland / [[http://trix.pl]]
 
 ### -5:00 EST
 
