@@ -19,9 +19,9 @@ Add yourself by timezone, copying one of the examples below.
 
 #### Companies
 
+* Collective Idea / Holland, MI / [[http://collectiveidea.com]]
 * Paperless Post / NYC / [[http://www.paperlesspost.com]]
 * Wejetset / Philadelphia / [[http://www.wejetset.com]]
-* Collective Idea / Holland, MI / [[http://collectiveidea.com]]
 
 ### -8:00 PST
 
