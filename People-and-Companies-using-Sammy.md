@@ -4,6 +4,12 @@ Add yourself by timezone, copying one of the examples below.
 
 ---
 
+### 0:00 GMT
+
+#### People
+
+* Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
+
 ### -5:00 EST
 
 #### People
