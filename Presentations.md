@@ -1,5 +1,7 @@
 Here are videos and slides of presentations about Sammy.js
 
+---
+
 * [[More Deeper Sammy / #socaljs / @aq|http://swinger.quirkey.com/#/preso/sammy-socal/display/1]] 
 * [[Intro to Sammy / @brandonaaron|http://www.slideshare.net/brandon.aaron/intro-to-sammy]]
 * [[All About Sammy / #pdx.js|http://www.slideshare.net/joydivider/sammy]]

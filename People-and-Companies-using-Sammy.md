@@ -2,6 +2,8 @@ A list of people, companies, and organizations using Sammy and enjoying it.
 
 Add yourself by timezone, copying one of the examples below.
 
+---
+
 ### -5:00 EST
 
 #### People
