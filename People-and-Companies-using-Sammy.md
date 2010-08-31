@@ -9,6 +9,7 @@ Add yourself by timezone, copying one of the examples below.
 #### People
 
 * Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
+* Kelvin Luck / London / [[http://github.com/vitch]] / [[@vitch|http://twitter.com/vitch]]
 
 #### Companies
 
