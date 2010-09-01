@@ -55,3 +55,4 @@ Add yourself by timezone, copying one of the examples below.
 * Aaron Quint / Bay Area / [[http://github.com/quirkey]] / [[@aq|http://twitter.com/aq]]
 * Pierre Larochelle / San Francisco / [[http://github.com/pierrel]] / [[@pierre_l | http://twitter.com/pierre_l]]
 * John Barnette / Seattle / [[http://github.com/jbarnette]] / [[@jbarnette | http://twitter.com/jbarnette]]
+* Rich Manalang / Oakland / [[http://github.com/manalang]] / [[@rmanalan | http://twitter.com/rmanalan]]
