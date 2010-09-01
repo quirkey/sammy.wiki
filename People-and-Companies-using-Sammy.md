@@ -52,6 +52,12 @@ Add yourself by timezone, copying one of the examples below.
 * Paperless Post / NYC / [[http://www.paperlesspost.com]]
 * Wejetset / Philadelphia / [[http://www.wejetset.com]]
 
+### -7:00 MST
+
+#### People
+
+* i.m. ruzz / Calgary, AB, CAN / [[http://github.com/ruzz]] / [[@ruzz | http://twitter.com/ruzz]]
+
 ### -8:00 PST
 
 #### People
