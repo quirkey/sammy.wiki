@@ -4,17 +4,6 @@ Add yourself by timezone, copying one of the examples below.
 
 ---
 
-### 0:00 GMT
-
-#### People
-
-* Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
-* Kelvin Luck / London / [[http://github.com/vitch]] / [[@vitch|http://twitter.com/vitch]]
-
-#### Companies
-
-* [[Rotaville Rota Software|http://rotaville.com]] / [[@rotaville|http://twitter.com/rotaville]]
-
 ### +1:00 GMT
 
 #### People
@@ -26,6 +15,19 @@ Add yourself by timezone, copying one of the examples below.
 
 * TRiX / Poland / [[http://trix.pl]]
 * natureOffice / Germany / [[http://www.natureOffice.com]]
+
+
+### 0:00 GMT
+
+#### People
+
+* Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
+* Kelvin Luck / London / [[http://github.com/vitch]] / [[@vitch|http://twitter.com/vitch]]
+
+#### Companies
+
+* [[Rotaville Rota Software|http://rotaville.com]] / London / [[@rotaville|http://twitter.com/rotaville]]
+
 
 ### -3:00 GMT
 
