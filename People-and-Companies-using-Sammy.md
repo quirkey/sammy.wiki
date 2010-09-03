@@ -54,6 +54,12 @@ Add yourself by timezone, copying one of the examples below.
 * Paperless Post / NYC / [[http://www.paperlesspost.com]]
 * Wejetset / Philadelphia / [[http://www.wejetset.com]]
 
+### -6:00 CST
+
+#### Companies
+
+* Sentinel Design / Austin, TX / [[http://sentineldesign.com]]
+
 ### -7:00 MST
 
 #### People
