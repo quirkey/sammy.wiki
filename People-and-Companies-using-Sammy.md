@@ -28,7 +28,7 @@ Add yourself by timezone, copying one of the examples below.
 #### Companies
 
 * [[Rotaville Rota Software|http://rotaville.com]] / London / [[@rotaville|http://twitter.com/rotaville]]
-
+* [[New Bamboo|http://new-bamboo.co.uk]] / London / [[@newbamboo|http://twitter.com/newbamboo]]
 
 ### -3:00 GMT
 
