@@ -74,3 +74,8 @@ Add yourself by timezone, copying one of the examples below.
 * Pierre Larochelle / San Francisco / [[http://github.com/pierrel]] / [[@pierre_l | http://twitter.com/pierre_l]]
 * John Barnette / Seattle / [[http://github.com/jbarnette]] / [[@jbarnette | http://twitter.com/jbarnette]]
 * Rich Manalang / Oakland / [[http://github.com/manalang]] / [[@rmanalan | http://twitter.com/rmanalan]]
+* James Brumond / Portland PDX Area / [[http://github.com/kbjr]] / [[@kbjr14 | http://twitter.com/kbjr14]]
+
+#### Companies
+
+* Bezalel Studios / Vancouver, WA / [[http://bezalel-studios.com]]
