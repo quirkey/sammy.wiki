@@ -76,6 +76,7 @@ Add yourself by timezone, copying one of the examples below.
 * John Barnette / Seattle / [[http://github.com/jbarnette]] / [[@jbarnette | http://twitter.com/jbarnette]]
 * Rich Manalang / Oakland / [[http://github.com/manalang]] / [[@rmanalan | http://twitter.com/rmanalan]]
 * James Brumond / Portland PDX Area / [[http://github.com/kbjr]] / [[@kbjr14 | http://twitter.com/kbjr14]]
+* Daniel Dotsenko / Los Angeles / [[http://github.com/dvdotsenko/ges]]
 
 #### Companies
 
