@@ -12,6 +12,7 @@ Add yourself by timezone, copying one of the examples below.
 * Jacek Becela / Pszczyna / [[http://github.com/ncr]] / [[@jacek_becela|http://twitter.com/jacek_becela]]
 * Frank Prößdorf / Germany / [[http://github.com/endor]] / [[ @bionadeholunder|http://twitter.com/bionadeholunder]]
 * Jens Bissinger / Germany / [[http://github.com/dpree]] / [[ @dpree|http://twitter.com/dpree]]
+* Benjamin Reitzammer / Germany [[http://github.com/nureineide]] / [[ @benjamin|http://twitter.com/benjamin]]
 
 #### Companies
 
