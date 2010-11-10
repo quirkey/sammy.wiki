@@ -21,7 +21,7 @@ Add yourself by timezone, copying one of the examples below.
 * TRiX / Poland / [[http://trix.pl]]
 * natureOffice / Germany / [[http://www.natureOffice.com]]
 * IntoTheWeb / Belgium / [[http://www.intotheweb.be]]
-
+* af83 / France / [[http://af83.com]]
 
 ### 0:00 GMT
 
