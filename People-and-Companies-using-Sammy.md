@@ -52,7 +52,7 @@ Add yourself by timezone, copying one of the examples below.
 * Michael Bernstein / NYC / [[http://github.com/mrb]] / [[@mrb_bk|http://twitter.com/mrb_bk]]
 * Brandon Keepers / Holland, MI / [[http://github.com/brandon]] / [[@bkeepers|http://twitter.com/bkeepers]]
 * Russell Jones / South Portland, ME / [[http://github.com/CodeOfficer]] / [[@codeofficer|http://twitter.com/codeofficer]]
-* David Laribee / Atlanta, GA / [[http://github.com/laribee]] / [[@laribee|http://laribee.com]]
+* David Laribee / Atlanta, GA / [[http://github.com/laribee]] / [[@laribee|http://twitter.com/laribee]]
 
 #### Companies
 
