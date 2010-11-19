@@ -4,6 +4,12 @@ Add yourself by timezone, copying one of the examples below.
 
 ---
 
+### +3:00 GMT
+
+#### People
+
+* Vladimir Dronnikov / Russia / [[http://github.com/dvv]]
+
 ### +1:00 GMT
 
 #### People
