@@ -59,6 +59,7 @@ Add yourself by timezone, copying one of the examples below.
 * Brandon Keepers / Holland, MI / [[http://github.com/brandon]] / [[@bkeepers|http://twitter.com/bkeepers]]
 * Russell Jones / South Portland, ME / [[http://github.com/CodeOfficer]] / [[@codeofficer|http://twitter.com/codeofficer]]
 * David Laribee / Atlanta, GA / [[http://github.com/laribee]] / [[@laribee|http://twitter.com/laribee]]
+* Steven Harman / Atlanta, GA / [[http://github.com/stevenharman]] / [[@stevenharman|http://twitter.com/stevenharman]]
 
 #### Companies
 
