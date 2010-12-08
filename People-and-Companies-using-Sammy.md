@@ -35,6 +35,7 @@ Add yourself by timezone, copying one of the examples below.
 
 * Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
 * Kelvin Luck / London / [[http://github.com/vitch]] / [[@vitch|http://twitter.com/vitch]]
+
 #### Companies
 
 * [[Rotaville Rota Software|http://rotaville.com]] / London / [[@rotaville|http://twitter.com/rotaville]]
