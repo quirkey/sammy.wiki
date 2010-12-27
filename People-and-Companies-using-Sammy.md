@@ -71,10 +71,6 @@ Add yourself by timezone, copying one of the examples below.
 
 ### -6:00 CST
 
-#### Companies
-
-* Sentinel Design / Austin, TX / [[http://sentineldesign.com]]
-
 ### -7:00 MST
 
 #### People
