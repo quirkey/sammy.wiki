@@ -91,3 +91,4 @@ Add yourself by timezone, copying one of the examples below.
 #### Companies
 
 * Bezalel Studios / Vancouver, WA / [[http://bezalel-studios.com]]
+* Avalon Labs LLC / Eugene, OR / [[http://www.avalonlabs.net]]
