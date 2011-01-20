@@ -21,7 +21,7 @@ Add yourself by timezone, copying one of the examples below.
 * Jens Bissinger / Germany / [[http://github.com/dpree]] / [[ @dpree|http://twitter.com/dpree]]
 * Benjamin Reitzammer / Germany [[http://github.com/nureineide]] / [[ @benjamin|http://twitter.com/benjamin]]
 * Anthony Heukmes / Belgium [[http://github.com/ahe]] / [[ @2dc|http://twitter.com/2dc]]
-* Sergio Rus / Spain / [[http://github.com/srus]] / [[@sergiorus|http://twitter.com/sergiorus]]
+* Sergio Rus / Seville (Spain) / [[http://github.com/srus]] / [[@sergiorus|http://twitter.com/sergiorus]]
 
 #### Companies
 
