@@ -21,6 +21,7 @@ Add yourself by timezone, copying one of the examples below.
 * Jens Bissinger / Germany / [[http://github.com/dpree]] / [[ @dpree|http://twitter.com/dpree]]
 * Benjamin Reitzammer / Germany [[http://github.com/nureineide]] / [[ @benjamin|http://twitter.com/benjamin]]
 * Anthony Heukmes / Belgium [[http://github.com/ahe]] / [[ @2dc|http://twitter.com/2dc]]
+* Sergio Rus / Spain / [[http://github.com/srus]] / [[@sergiorus|http://twitter.com/sergiorus]]
 
 #### Companies
 
@@ -28,6 +29,7 @@ Add yourself by timezone, copying one of the examples below.
 * natureOffice / Germany / [[http://www.natureOffice.com]]
 * IntoTheWeb / Belgium / [[http://www.intotheweb.be]]
 * af83 / France / [[http://af83.com]]
+* Mowento / Spain / [[http://mowento.com]]
 
 ### 0:00 GMT
 
