@@ -29,7 +29,7 @@ Add yourself by timezone, copying one of the examples below.
 * natureOffice / Germany / [[http://www.natureOffice.com]]
 * IntoTheWeb / Belgium / [[http://www.intotheweb.be]]
 * af83 / France / [[http://af83.com]]
-* Mowento / Spain / [[http://mowento.com]]
+* Mowento / Seville (Spain) / [[http://mowento.com]]
 
 ### 0:00 GMT
 
