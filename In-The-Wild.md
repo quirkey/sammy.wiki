@@ -2,6 +2,11 @@ Projects, sites, apps, examples of Sammy.js in production.
 
 ---
 
+* [[ZenDesk|http://www.zendesk.com]]
+* [[Posterous|http://posterous.com]]
+* [[Disqus|http://www.disqus.com]]
+* [[Paperless Post|http://www.paperlesspost.com]]
+* [[WeJetSet|http://www.wejetset.com]]
 * [[photowall|http://www.photowall.com/]]
 * [[qui.tw|http://qui.tw/]]
 * [[http://sentineldesign.net/]]
