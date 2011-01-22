@@ -10,4 +10,4 @@ Projects, sites, apps, examples of Sammy.js in production.
 * [[photowall|http://www.photowall.com/]]
 * [[qui.tw|http://qui.tw/]]
 * [[http://sentineldesign.net/]]
-* [[junkscast.com|http://www.junkscast.com]]
+* [[Sports Junkies Instant Search|http://www.junkscast.com]]
