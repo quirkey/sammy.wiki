@@ -26,7 +26,7 @@ Add yourself by timezone, copying one of the examples below.
 #### Companies
 
 * TRiX / Poland / [[http://trix.pl]]
-* natureOffice / Germany / [[http://www.natureOffice.com]]
+* [[natureOffice|http://www.natureOffice.com]] / Germany / [[@natureOffice|http://twitter.com/natureOffice]]
 * IntoTheWeb / Belgium / [[http://www.intotheweb.be]]
 * af83 / France / [[http://af83.com]]
 * Mowento / Seville (Spain) / [[http://mowento.com]]
