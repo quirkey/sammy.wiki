@@ -1,6 +1,6 @@
 ![Sammy.js](http://sammyjs.org/images/sammy-logo.gif)
 
-[http://sammyjs.org](http://sammyjs.org)
+### [http://sammyjs.org](http://sammyjs.org)
 
 ## Resources
 
