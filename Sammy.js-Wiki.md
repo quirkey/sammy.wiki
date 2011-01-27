@@ -1,4 +1,4 @@
-Welcome to the Sammy.js Wiki
+![Sammy.js](http://sammyjs.org/images/sammy-logo.gif)
 
 ## Resources
 
