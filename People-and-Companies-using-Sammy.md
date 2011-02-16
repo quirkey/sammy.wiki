@@ -3,6 +3,11 @@ A list of people, companies, and organizations using Sammy and enjoying it.
 Add yourself by timezone, copying one of the examples below.
 
 ---
+### +8:00 GMT
+
+#### People
+
+* Vinay m (Artminister) / Singapore / [[http://artminister.com]]
 
 ### +3:00 GMT
 
