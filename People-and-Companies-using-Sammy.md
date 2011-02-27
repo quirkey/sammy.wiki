@@ -3,6 +3,12 @@ A list of people, companies, and organizations using Sammy and enjoying it.
 Add yourself by timezone, copying one of the examples below.
 
 ---
+### +10:00 GMT
+
+#### Companies
+
+* [[SMASH!|http://www.smash.org.au]] / Sydney, Australia / [[@smashcon|http://twitter.com/smashcon]]
+
 ### +8:00 GMT
 
 #### People
