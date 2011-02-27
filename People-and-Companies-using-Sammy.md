@@ -40,6 +40,7 @@ Add yourself by timezone, copying one of the examples below.
 
 #### People
 
+* Gianfranco Cecconi / Berkhamsted (London) / [[http://github.com/giacecco]] / [[@giacecco|http://twitter.com/giacecco]]
 * Joe Corcoran / London / [[http://github.com/joecorcoran]] / [[@josephcorcoran|http://twitter.com/josephcorcoran]]
 * Kelvin Luck / London / [[http://github.com/vitch]] / [[@vitch|http://twitter.com/vitch]]
 * [[Craig A Rodway|http://webman.me.uk/]] / Newcastle / [[http://github.com/craigrodway]] / [[@webman_|http://twitter.com/webman_]]
