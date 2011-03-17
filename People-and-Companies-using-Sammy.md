@@ -61,6 +61,7 @@ Add yourself by timezone, copying one of the examples below.
 
 #### People
 
+* Henrique Gogó / Brazil / [[http://www.gogs.com.br]] / [[@henriquegogo|http://twitter.com/henriquegogo]]
 * Rainer Borene / Brazil / [[http://github.com/rainerborene]] / [[@rainerborene|http://twitter.com/rainerborene]]
 
 #### Companies
