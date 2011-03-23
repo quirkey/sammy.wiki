@@ -21,6 +21,11 @@ Add yourself by timezone, copying one of the examples below.
 
 * Vladimir Dronnikov / Russia / [[http://github.com/dvv]]
 
+#### Companies
+
+* Diglossa / Russia / [[http://diglossa.org]]
+
+
 ### +1:00 GMT
 
 #### People
