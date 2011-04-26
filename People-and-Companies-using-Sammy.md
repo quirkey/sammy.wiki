@@ -73,6 +73,7 @@ Add yourself by timezone, copying one of the examples below.
 
 #### Companies
 
+* Fortes Informática / Brazil / Total Contador hotsite / [[http://www.totalcontador.com.br]]
 * Fluzz / Brazil / [[http://fluzz.com.br]]
 
 ### -5:00 EST
