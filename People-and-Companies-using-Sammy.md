@@ -112,6 +112,7 @@ Add yourself by timezone, copying one of the examples below.
 * Rich Manalang / Oakland / [[http://github.com/manalang]] / [[@rmanalan | http://twitter.com/rmanalan]]
 * James Brumond / Portland PDX Area / [[http://github.com/kbjr]] / [[@kbjr14 | http://twitter.com/kbjr14]]
 * Daniel Dotsenko / Los Angeles / [[http://github.com/dvdotsenko/ges]]
+* Felipe Oliveira (Klout) / San Francisco, CA / [[http://github.com/feliperazeek]] / [[@_felipera|http://twitter.com/_felipera]]
 
 #### Companies
 
