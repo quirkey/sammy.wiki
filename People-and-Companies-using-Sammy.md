@@ -7,6 +7,7 @@ Add yourself by timezone, copying one of the examples below.
 
 #### Companies
 
+* [[Tectonic Digital|http://www.tectonic.net.au]] / Sydney, Australia
 * [[SMASH!|http://www.smash.org.au]] / Sydney, Australia / [[@smashcon|http://twitter.com/smashcon]]
 * [[TumblrThemr|http://tumblrthemr.icelab.com.au]] / Canberra, Australia / [[@tumblrthemr|http://twitter.com/tumblrthemr]]
 * [[Icelab|http://icelab.com.au]] / Canberra, Australia / [[@icelab|http://twitter.com/icelab]]
