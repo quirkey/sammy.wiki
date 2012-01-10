@@ -1,7 +1,7 @@
 Projects, sites, apps, examples of Sammy.js in production.
 
 ---
-
+* [[Ferrari 150 Italia|http://ferrari150italia.ferrari.com/]]
 * [[ZenDesk|http://www.zendesk.com]]
 * [[Posterous|http://posterous.com]]
 * [[Disqus|http://www.disqus.com]]
