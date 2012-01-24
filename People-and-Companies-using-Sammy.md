@@ -113,6 +113,7 @@ Add yourself by timezone, copying one of the examples below.
 * James Brumond / Portland PDX Area / [[http://github.com/kbjr]] / [[@kbjr14 | http://twitter.com/kbjr14]]
 * Daniel Dotsenko / Los Angeles / [[http://github.com/dvdotsenko/ges]]
 * Felipe Oliveira (Klout) / San Francisco, CA / [[http://github.com/feliperazeek]] / [[@_felipera|http://twitter.com/_felipera]]
+* Matthew Rotter / Portland / [[http://github.com/matthewrotter]] / [[@chuco | http://twitter.com/chuco]]
 
 #### Companies
 
