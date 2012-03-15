@@ -59,6 +59,7 @@ Add yourself by timezone, copying one of the examples below.
 * Kelvin Luck / London / [[http://github.com/vitch]] / [[@vitch|http://twitter.com/vitch]]
 * [[Craig A Rodway|http://webman.me.uk/]] / Newcastle / [[http://github.com/craigrodway]] / [[@webman_|http://twitter.com/webman_]]
 * Gerard Flanagan / UK, Ireland / [[http://github.com/worrp]] / [[@worrp|http://twitter.com/worrp]]
+* Ricardo Mendes / Porto, Portugal / [[http://locks.github.com]] / [[@locks|http://twitter.com/locks]]
 
 #### Companies
 
