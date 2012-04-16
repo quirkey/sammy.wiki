@@ -7,3 +7,4 @@ Add your projects and examples here with links to source on github where possibl
 * [[swinger|http://github.com/quirkey/swinger]] - Keynote like tool built with Couchapp and Sammy.js, live demo at [[http://swinger.quirkey.com]]
 * [[Christmas at Biltmore|http://christmas.biltmore.com]] - A Christmas website for the Biltmore estate build with Sammy.js
 * [[Github Analytics|http://githubanalytics.felipera.cloudbees.net/]] - A webapp that uses Github's API to showcase the power of Sammy.js and Play! Framework
+* [[Map of CPAN|http://mapofcpan.org/]] - An interactive visualisation of Perl modules in CPAN.  Explore modules and their dependencies by searching, zooming, panning and clicking to drill down.
