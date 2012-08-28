@@ -42,6 +42,7 @@ Add yourself by timezone, copying one of the examples below.
 * Anthony Heukmes / Belgium [[http://github.com/ahe]] / [[ @2dc|http://twitter.com/2dc]]
 * Sergio Rus / Seville (Spain) / [[http://github.com/srus]] / [[@sergiorus|http://twitter.com/sergiorus]]
 * Emmanuel Olowosulu / Nigeria / [[http://github.com/seyisulu]] / [[@seyisulu|http://twitter.com/seyisulu]]
+* Octavian Damiean / Austria / [[http://github.com/mainerror]] / [[ @mainerror|http://twitter.com/mainerror]]
 
 #### Companies
 
