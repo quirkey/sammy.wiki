@@ -125,3 +125,4 @@ Add yourself by timezone, copying one of the examples below.
 * Avalon Labs LLC / Eugene, OR / [[http://www.avalonlabs.net]]
 * Disqus / San Francisco, CA / [[http://disqus.com]]
 * Carrot Creative / Brooklyn, NY / [[http://www.carrotcreative.com]]
+* CircleCi / San Francisco, CA / [[https://circleci.com]]
