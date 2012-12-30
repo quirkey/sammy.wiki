@@ -51,6 +51,7 @@ Add yourself by timezone, copying one of the examples below.
 * IntoTheWeb / Belgium / [[http://www.intotheweb.be]]
 * af83 / France / [[http://af83.com]]
 * Mowento / Seville (Spain) / [[http://mowento.com]]
+* Twittie / Poland / [[http://twittie.com]]
 
 ### 0:00 GMT
 
