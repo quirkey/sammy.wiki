@@ -16,3 +16,4 @@ Projects, sites, apps, examples of Sammy.js in production.
 * [[Only the Links|http://onlythelinks.com]]
 * [[HazelDoc|http://hazeldoc.org/]]
 * [[Anusol|http://www.pilesadvice.co.uk/piles-advice-videos.html#/what-are-piles-and-their-symptoms]]
+* [[CircleCi|https://circleci.com]]
