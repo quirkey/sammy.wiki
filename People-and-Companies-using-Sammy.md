@@ -63,6 +63,7 @@ Add yourself by timezone, copying one of the examples below.
 * [[Craig A Rodway|http://webman.me.uk/]] / Newcastle / [[http://github.com/craigrodway]] / [[@webman_|http://twitter.com/webman_]]
 * Gerard Flanagan / UK, Ireland / [[http://github.com/worrp]] / [[@worrp|http://twitter.com/worrp]]
 * Ricardo Mendes / Porto, Portugal / [[http://locks.github.com]] / [[@locks|http://twitter.com/locks]]
+* Nick Dunn / London / [[http://github.com/nickdunn]] / [[@nickdunn|http://twitter.com/nickdunn]]
 
 #### Companies
 
