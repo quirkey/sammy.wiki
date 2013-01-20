@@ -64,6 +64,7 @@ Add yourself by timezone, copying one of the examples below.
 * Gerard Flanagan / UK, Ireland / [[http://github.com/worrp]] / [[@worrp|http://twitter.com/worrp]]
 * Ricardo Mendes / Porto, Portugal / [[http://locks.github.com]] / [[@locks|http://twitter.com/locks]]
 * Nick Dunn / London / [[http://github.com/nickdunn]] / [[@nickdunn|http://twitter.com/nickdunn]]
+* Fazal Khan / London / [[http://git.io/D]] / [[@fazalkhan|http://twitter.com/fazalkhan]]
 
 #### Companies
 
