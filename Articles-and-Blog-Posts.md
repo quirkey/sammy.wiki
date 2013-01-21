@@ -2,7 +2,6 @@ Articles and Blog Posts about or featuring Sammy.js
 
 ---
 
-* [[Sammy - a jQuery Web Framework|http://www.drdobbs.com/blog/archives/2009/05/sammy_a_jquery.html]]
 * [[Practical uses for Sammy|http://blog.joecorcoran.co.uk/past/2009/7/2/practical_uses_for_sammy/]]
 * [[QuirkeyBlog: Sammy|http://www.quirkey.com/blog/category/sammy/]]
 * [[When Sammy Met Jasmine (testing)|http://blog.joecorcoran.co.uk/past/2010/9/1/when_sammy_met_jasmine/]]
