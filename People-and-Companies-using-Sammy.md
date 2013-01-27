@@ -103,6 +103,10 @@ Add yourself by timezone, copying one of the examples below.
 
 ### -6:00 CST
 
+#### Companies
+
+* Athas Health / Dallas, TX / [[http://www.athas-health.com]]
+
 ### -7:00 MST
 
 #### People
