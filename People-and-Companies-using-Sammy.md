@@ -94,6 +94,7 @@ Add yourself by timezone, copying one of the examples below.
 * David Laribee / Atlanta, GA / [[http://github.com/laribee]] / [[@laribee|http://twitter.com/laribee]]
 * Steven Harman / Atlanta, GA / [[http://github.com/stevenharman]] / [[@stevenharman|http://twitter.com/stevenharman]]
 * Andrew Rabon / Boston, MA / [[https://github.com/andrewrabon]] / [[@andrewrabon|https://twitter.com/andrewrabon]]
+* Brett Nieland / Lexington, KY / [[http://taskstat.com]]
 
 #### Companies
 
