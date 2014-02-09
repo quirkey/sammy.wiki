@@ -13,6 +13,12 @@ Add yourself by timezone, copying one of the examples below.
 * [[Icelab|http://icelab.com.au]] / Canberra, Australia / [[@icelab|http://twitter.com/icelab]]
 * [[Dingu Blue|http://www.dingublue.com.au]] / Brisbane, Australia
 
+
+#### People
+
+* [[https://github.com/jdfolino/sammyjs-rails-auth]] / MELBOURNE, Australia / [[@jdfolino|http://twitter.com/jdfolino]]
+
+
 ### +8:00 GMT
 
 #### People
