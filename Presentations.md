@@ -7,5 +7,4 @@ Here are videos and slides of presentations about Sammy.js
 * [[All About Sammy / #pdx.js|http://www.slideshare.net/joydivider/sammy]]
 * [[Sammy.js/ #jqcon09 / @aq|http://swinger.quirkey.com/#/preso/jqcon_09/display/1]]
 * [[NoSQL No Problem/ #nosqlny / @aq|http://www.slideshare.net/quirkey/sammyjs-nosql-no-problem]]
-* [[Sammy.js/ #jqcon09 / @aq|http://swinger.quirkey.com/#/preso/jqcon_09/display/1]]
 * [[Urls amigáveis em JavaScript com Sammy JS / @henriquegogo|http://www.slideshare.net/henriquegogo/urls-amigveis-em-javascript-com-sammy-js]]
