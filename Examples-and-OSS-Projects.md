@@ -9,3 +9,4 @@ Add your projects and examples here with links to source on github where possibl
 * [[Github Analytics|http://githubanalytics.felipera.cloudbees.net/]] - A webapp that uses Github's API to showcase the power of Sammy.js and Play! Framework
 * [[Map of CPAN|http://mapofcpan.org/]] - An interactive visualisation of Perl modules in CPAN.  Explore modules and their dependencies by searching, zooming, panning and clicking to drill down.
 * [[Simple Token Based Authentication Example|https://github.com/jdfolino/sammyjs-rails-auth]] - Shows how to use rails and Sammy.js to do token based authentication
+* [[Frontend Routing with Sammy.js|https://github.com/JustBuildSomething/Frontend-Routing-with-Sammy.js]] - A very basic example Sammy.js project showing controller, view, and file organization.
