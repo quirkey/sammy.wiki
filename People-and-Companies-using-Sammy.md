@@ -72,6 +72,7 @@ Add yourself by timezone, copying one of the examples below.
 * Ricardo Mendes / Porto, Portugal / [[http://locks.github.com]] / [[@locks|http://twitter.com/locks]]
 * Nick Dunn / London / [[http://github.com/nickdunn]] / [[@nickdunn|http://twitter.com/nickdunn]]
 * Fazal Khan / London / [[http://git.io/D]] / [[@fazalkhan|http://twitter.com/fazalkhan]]
+* Patricia Organ / Galway, Ireland / [[https://github.com/patriciaorgan]]
 
 #### Companies
 
