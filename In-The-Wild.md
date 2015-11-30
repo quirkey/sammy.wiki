@@ -13,3 +13,4 @@ Projects, sites, apps, examples of Sammy.js in production.
 * [[Anusol|http://www.pilesadvice.co.uk/piles-advice-videos.html#/what-are-piles-and-their-symptoms]]
 * [[CircleCi|https://circleci.com]]
 * [[Fromagerie Amstutz|http://www.fromagerieamstutz.ch/]]
+* [[CXPCMS|https://github.com/chaegumi/cxpcms]]
