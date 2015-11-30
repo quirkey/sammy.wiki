@@ -24,6 +24,7 @@ Add yourself by timezone, copying one of the examples below.
 #### People
 
 * Vinay m (Artminister) / Singapore / [[http://artminister.com]]
+* Chaegumi / China / [[https://github.com/chaegumi/cxpcms]]
 
 ### +3:00 GMT
 
