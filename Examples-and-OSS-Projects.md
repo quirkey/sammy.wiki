@@ -13,3 +13,4 @@ Add your projects and examples here with links to source on github where possibl
 * [[Simple MVC with Sammy, Nprogress, and jQuery|https://gist.github.com/r3wt/ac8126426832424bf9c4]] - Quickly prototype UI's with this awesome Sammy seedkit.
 * [[SB Admin 2 with Sammy|https://github.com/chaegumi/sb-admin-2-sammyjs]] - Shows a Smarty sammy route
 * [[Codeigniter+AdminLte+Sammy|https://github.com/chaegumi/cxpcms]] - A CMS Example
+* [[RockRaptor|https://www.rockraptor.com/]] - A webapp for listening to music from various sources, built with sammy.js
